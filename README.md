@@ -1,57 +1,24 @@
-# راهنمای فارسی مطالعه LPIC-1
+# LPIC-1 Syllabus
 
-راهنمای ساختاریافته فارسی برای آمادگی آزمون‌های رسمی LPIC-1 نسخه 5.0.
+Current objective version: 5.0
 
-## وضعیت سرفصل‌ها
+Exam codes: 101-500 and 102-500
 
-- نسخه رسمی اهداف: 5.0
-- آزمون‌ها: 101-500 و 102-500
-- مرجع رسمی اهداف: https://www.lpi.org/our-certifications/exam-101-102-objectives
-- برای دریافت گواهی LPIC-1 باید هر دو آزمون 101 و 102 قبول شوند.
-- هر آزمون 60 سؤال و 90 دقیقه زمان دارد.
-- این پروژه آموزشی است و جایگزین مستندات رسمی LPI یا نمونه‌سؤالات معتبر نیست.
+Official objectives:
+https://www.lpi.org/our-certifications/exam-101-102-objectives
 
-## ساختار repository
+## Exam 101-500
 
-- `docs/exam-101.md`: سرفصل کامل آزمون 101-500
-- `docs/exam-102.md`: سرفصل کامل آزمون 102-500
-- `docs/study-plan.md`: برنامه پیشنهادی مطالعه و آزمایشگاه
-- `labs/`: تمرین‌های عملی پیشنهادی
+1. System Architecture
+2. Linux Installation and Package Management
+3. GNU and Unix Commands
+4. Devices, Linux Filesystems, Filesystem Hierarchy Standard
 
-## سرفصل کلی
+## Exam 102-500
 
-### آزمون 101-500
-
-1. معماری سیستم
-2. نصب Linux و مدیریت پکیج‌ها
-3. دستورات GNU و Unix
-4. دستگاه‌ها، فایل‌سیستم‌های Linux و FHS
-
-### آزمون 102-500
-
-1. Shell و Shell Scripting
-2. رابط‌ها و Desktop
-3. وظایف مدیریتی
-4. سرویس‌های ضروری سیستم
-5. مبانی شبکه
-6. امنیت
-
-## روش پیشنهادی یادگیری
-
-1. هر مبحث را از مستندات رسمی بخوان.
-2. دستورات را روی ماشین مجازی اجرا کن.
-3. برای هر موضوع یک سناریوی خرابی و عیب‌یابی تمرین کن.
-4. خلاصه دستورات و تفاوت توزیع‌ها را ثبت کن.
-5. در پایان هر بخش، آزمون آزمایشی و مرور خطاها انجام بده.
-
-## محیط آزمایشگاهی پیشنهادی
-
-- Ubuntu Server یا Debian برای تمرین APT و DPKG
-- Rocky Linux یا AlmaLinux برای تمرین RPM و DNF
-- VirtualBox یا VMware
-- دو ماشین مجازی برای تمرین SSH، شبکه و انتقال فایل
-- یک دیسک مجازی اضافه برای پارتیشن‌بندی و LVM
-
-## توجه درباره نسخه
-
-در زمان تدوین این repository، مرجع رسمی LPI نسخه 5.0 را برای LPIC-1 با کدهای 101-500 و 102-500 معرفی می‌کند. پیش از ثبت‌نام آزمون، صفحه رسمی LPI را دوباره بررسی کنید.
+1. Shells and Shell Scripting
+2. Interfaces and Desktops
+3. Administrative Tasks
+4. Essential System Services
+5. Networking Fundamentals
+6. Security
