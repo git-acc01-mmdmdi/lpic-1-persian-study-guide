@@ -1,233 +1,216 @@
-# سرفصل آزمون LPIC-1 101-500
+# LPIC-1 Exam 101-500
 
-مرجع رسمی: https://www.lpi.org/our-certifications/exam-101-102-objectives
+Official objectives:
+https://www.lpi.org/our-certifications/exam-101-102-objectives
 
-## موضوع 101: معماری سیستم
+## 101 System Architecture
 
-### 101.1 تعیین و پیکربندی تنظیمات سخت‌افزار
+### 101.1 Determine and Configure Hardware Settings
 
-- شناسایی سخت‌افزار و منابع سیستم
-- دستگاه‌های PCI و USB
-- بررسی اطلاعات سخت‌افزار با `lspci`، `lsusb` و `dmesg`
-- آشنایی با فایل‌های `/proc` و `/sys`
-- تنظیمات پایه دستگاه‌ها و ماژول‌های کرنل
+- Hardware identification
+- PCI and USB devices
+- `lspci`, `lsusb`, `dmesg`
+- `/proc` and `/sys`
+- Kernel modules
 
-### 101.2 بوت سیستم
+### 101.2 Boot the System
 
-- مراحل بوت Linux
-- BIOS و UEFI
-- نقش bootloader، کرنل و initramfs
-- تنظیمات و عیب‌یابی GRUB2
-- پارامترهای کرنل در زمان بوت
-- مشاهده پیام‌های بوت با `dmesg` و journal
-- شناخت initrd و initramfs
+- BIOS and UEFI
+- Bootloader, kernel and initramfs
+- GRUB2 configuration
+- Kernel boot parameters
+- Boot messages and troubleshooting
 
-### 101.3 تغییر runlevel یا boot target و خاموش/راه‌اندازی مجدد سیستم
+### 101.3 Change Runlevels / Boot Targets and Shutdown or Reboot the System
 
-- SysVinit و runlevelها
-- systemd و targetها
-- single-user، rescue و emergency mode
+- SysVinit and runlevels
+- systemd targets
+- Single-user, rescue and emergency modes
 - `systemctl get-default`
 - `systemctl set-default`
 - `systemctl isolate`
-- خاموش‌کردن و reboot
-- هشدار به کاربران پیش از shutdown با `wall` و `shutdown`
-- شناخت Upstart در حد آشنایی
+- `shutdown`, `reboot`, `wall`
+- Upstart awareness
 
-## موضوع 102: نصب Linux و مدیریت پکیج‌ها
+## 102 Linux Installation and Package Management
 
-### 102.1 طراحی layout هارددیسک
+### 102.1 Design Hard Disk Layout
 
-- پارتیشن‌بندی MBR و GPT
-- پارتیشن‌های `/`، `/boot`، `/home`، `/var` و swap
-- تفاوت پارتیشن استاندارد و LVM
-- ملاحظات نصب روی سیستم‌های فیزیکی، مجازی و cloud
+- MBR and GPT partitioning
+- Root, boot, home, var and swap partitions
+- Standard partitions and LVM
+- Physical, virtual and cloud installations
 
-### 102.2 نصب boot manager
+### 102.2 Install a Boot Manager
 
-- نصب و پیکربندی GRUB2
-- فایل‌های اصلی GRUB
-- مفهوم boot entry
-- بازسازی تنظیمات GRUB
-- نصب bootloader روی دیسک یا پارتیشن
+- GRUB2 installation and configuration
+- Boot entries
+- GRUB configuration files
+- Bootloader installation targets
 
-### 102.3 مدیریت shared libraryها
+### 102.3 Manage Shared Libraries
 
-- کتابخانه‌های استاتیک و اشتراکی
+- Static and shared libraries
 - `ldd`
 - `ldconfig`
 - `/etc/ld.so.conf`
 - `/etc/ld.so.conf.d/`
-- متغیر `LD_LIBRARY_PATH`
+- `LD_LIBRARY_PATH`
 
-### 102.4 استفاده از Debian package management
+### 102.4 Use Debian Package Management
 
-- ساختار پکیج‌های `.deb`
+- Debian package structure
 - `dpkg`
 - `apt`
 - `apt-cache`
-- repository و dependency
-- نصب، حذف، ارتقا و بررسی پکیج‌ها
+- Repositories and dependencies
+- Package installation, removal and upgrade
 - `/etc/apt/sources.list`
-- نگهداری cache پکیج‌ها
 
-### 102.5 استفاده از RPM و YUM package management
+### 102.5 Use RPM and YUM Package Management
 
-- ساختار پکیج‌های `.rpm`
+- RPM package structure
 - `rpm`
 - `yum`
 - `dnf`
-- repository و dependency
-- نصب، حذف، ارتقا و بررسی پکیج‌ها
-- query کردن اطلاعات پکیج و فایل‌ها
+- Repositories and dependencies
+- Package installation, removal and upgrade
+- Package and file queries
 
-### 102.6 Linux به‌عنوان guest مجازی
+### 102.6 Linux as a Virtualization Guest
 
-- مفهوم hypervisor و virtual machine
-- تفاوت guest و host
-- driver و ابزارهای integration
-- resource allocation
-- آشنایی با cloud instance و image
-- نکات نصب Linux در محیط مجازی
+- Hypervisors and virtual machines
+- Guest and host systems
+- Integration tools and drivers
+- Resource allocation
+- Cloud instances and images
 
-## موضوع 103: دستورات GNU و Unix
+## 103 GNU and Unix Commands
 
-### 103.1 کار در خط فرمان
+### 103.1 Work on the Command Line
 
-- shell و command line
-- متغیر `PATH`
-- `man`، `info`، `help`، `type` و `which`
-- quoting و escaping
-- command history
-- alias
-- wildcard و pathname expansion
-- استفاده از `env` و `export`
+- Shell and command line
+- `PATH`
+- `man`, `info`, `help`, `type`, `which`
+- Quoting and escaping
+- Command history
+- Aliases
+- Wildcards and pathname expansion
+- `env` and `export`
 
-### 103.2 پردازش text stream با filterها
+### 103.2 Process Text Streams Using Filters
 
-- `cat`، `head`، `tail`
-- `cut`، `paste`، `join`
-- `sort`، `uniq`، `wc`
-- `tr`
-- `split`
-- `sed`
-- ترکیب چند filter در pipeline
+- `cat`, `head`, `tail`
+- `cut`, `paste`, `join`
+- `sort`, `uniq`, `wc`
+- `tr`, `split`, `sed`
+- Pipelines
 
-### 103.3 مدیریت پایه فایل‌ها
+### 103.3 Perform Basic File Management
 
-- `ls`، `cp`، `mv`، `rm`، `touch`
-- `mkdir` و `rmdir`
-- `find` و `locate`
-- `file` و `stat`
-- wildcardها
-- آرشیو با `tar`
-- فشرده‌سازی با `gzip`، `bzip2` و `xz`
-- `dd` در حد کاربردهای پایه
+- `ls`, `cp`, `mv`, `rm`, `touch`
+- `mkdir`, `rmdir`
+- `find`, `locate`
+- `file`, `stat`
+- `tar`
+- `gzip`, `bzip2`, `xz`
+- Basic `dd` usage
 
-### 103.4 stream، pipe و redirection
+### 103.4 Use Streams, Pipes and Redirects
 
-- stdin، stdout و stderr
-- `>`، `>>`، `<` و `2>`
-- `2>&1`
-- pipe با `|`
-- here document و here string
+- Standard input, output and error
+- `>`, `>>`, `<`, `2>` and `2>&1`
+- Pipes
+- Here documents and here strings
 - `/dev/null`
-- exit status و `echo $?`
+- Exit status
 
-### 103.5 ساخت، مشاهده و خاتمه پردازش‌ها
+### 103.5 Create, Monitor and Terminate Processes
 
-- foreground و background
-- `ps`، `top`، `pgrep` و `pidof`
-- `kill`، `pkill` و `killall`
-- `jobs`، `bg` و `fg`
-- سیگنال‌ها
-- process tree و `pstree`
+- Foreground and background processes
+- `ps`, `top`, `pgrep`, `pidof`
+- `kill`, `pkill`, `killall`
+- `jobs`, `bg`, `fg`
+- Signals
+- Process trees and `pstree`
 
-### 103.6 تغییر اولویت پردازش
+### 103.6 Modify Process Execution Priorities
 
-- مفهوم priority و nice value
+- Priority and nice values
 - `nice`
 - `renice`
-- مشاهده اولویت در `ps` و `top`
 
-### 103.7 جست‌وجو در فایل متنی با Regular Expression
+### 103.7 Search Text Files Using Regular Expressions
 
-- regex پایه و extended
+- Basic and extended regular expressions
 - `grep`
-- `egrep` یا `grep -E`
-- `fgrep` یا `grep -F`
-- anchorها، character class و repetition
-- ترکیب grep با pipe و redirection
+- `grep -E`
+- `grep -F`
+- Anchors, character classes and repetition
 
-### 103.8 ویرایش پایه فایل‌ها
+### 103.8 Perform Basic File Editing Operations Using vi
 
-- vi و vim
-- حالت command، insert و command-line
-- حرکت، جست‌وجو و جایگزینی
-- کپی، حذف و undo
-- ذخیره و خروج
+- vi and vim modes
+- Navigation
+- Search and replace
+- Copy, delete and undo
+- Save and exit
 
-## موضوع 104: دستگاه‌ها، فایل‌سیستم‌های Linux و FHS
+## 104 Devices, Linux Filesystems and the Filesystem Hierarchy Standard
 
-### 104.1 ساخت پارتیشن و فایل‌سیستم
+### 104.1 Create Partitions and Filesystems
 
-- `fdisk` و `gdisk`
-- `parted`
-- `mkfs` و `mke2fs`
-- ext2، ext3، ext4
-- XFS و Btrfs در حد شناخت
-- swap با `mkswap` و `swapon`
-- LVM: PV، VG و LV
+- `fdisk`, `gdisk`, `parted`
+- `mkfs`, `mke2fs`
+- ext2, ext3 and ext4
+- XFS and Btrfs awareness
+- `mkswap`, `swapon`
+- LVM: physical volumes, volume groups and logical volumes
 
-### 104.2 حفظ integrity فایل‌سیستم
+### 104.2 Maintain the Integrity of Filesystems
 
-- `fsck`
-- `e2fsck`
-- `dumpe2fs` و `tune2fs`
-- بررسی فضای آزاد با `df`
-- بررسی مصرف دایرکتوری با `du`
-- inode و محدودیت آن
-- مفهوم journal در فایل‌سیستم
+- `fsck`, `e2fsck`
+- `dumpe2fs`, `tune2fs`
+- `df` and `du`
+- Inodes
+- Filesystem journaling
 
-### 104.3 mount و umount فایل‌سیستم
+### 104.3 Control the Mounting and Unmounting of Filesystems
 
-- `mount` و `umount`
-- mount optionها
+- `mount`, `umount`
+- Mount options
 - `/etc/fstab`
-- UUID و label
-- bind mount
-- فایل‌سیستم‌های pseudo مانند proc، sysfs و tmpfs
-- mount خودکار در systemd
+- UUIDs and labels
+- Bind mounts
+- proc, sysfs and tmpfs
+- systemd automounting
 
-### 104.4 حذف شده در نسخه جاری
+### 104.4 Deleted Objective
 
-این هدف در نسخه 5.0 حذف شده است.
+- Removed from the current version 5.0 objectives
 
-### 104.5 مدیریت permission و ownership
+### 104.5 Manage File Permissions and Ownership
 
-- user، group و other
-- مجوزهای read، write و execute
-- `chmod`، `chown` و `chgrp`
-- حالت symbolic و numeric
-- SUID، SGID و sticky bit
+- User, group and other permissions
+- Read, write and execute permissions
+- `chmod`, `chown`, `chgrp`
+- Symbolic and numeric modes
+- SUID, SGID and sticky bit
 - `umask`
-- hard link و symbolic link
-- ACL در حد آشنایی
+- ACL awareness
 
-### 104.6 ایجاد و تغییر hard و symbolic link
+### 104.6 Create and Change Hard and Symbolic Links
 
 - `ln`
 - `ln -s`
-- تفاوت hard link و symbolic link
-- inode و محدودیت hard link
-- broken symbolic link
+- Hard links and symbolic links
+- Inodes
+- Broken symbolic links
 
-### 104.7 پیدا کردن فایل‌ها و قرار دادن آن‌ها در محل مناسب
+### 104.7 Find System Files and Place Files in the Correct Location
 
-- ساختار FHS
-- `/bin`، `/sbin`، `/usr/bin` و `/usr/sbin`
-- `/etc`، `/var`، `/home`، `/tmp` و `/opt`
-- `find` با شرط‌های مختلف
-- `locate` و به‌روزرسانی database
-- `xargs`
-- مدیریت فایل‌های موقت
+- Filesystem Hierarchy Standard
+- `/bin`, `/sbin`, `/usr/bin`, `/usr/sbin`
+- `/etc`, `/var`, `/home`, `/tmp`, `/opt`
+- `find`, `locate`, `xargs`
+- Temporary files
