@@ -1,261 +1,258 @@
-# سرفصل آزمون LPIC-1 102-500
+# LPIC-1 Exam 102-500
 
-مرجع رسمی: https://www.lpi.org/our-certifications/exam-101-102-objectives
+Official objectives:
+https://www.lpi.org/our-certifications/exam-101-102-objectives
 
-## موضوع 105: Shell و Shell Scripting
+## 105 Shells and Shell Scripting
 
-### 105.1 شخصی‌سازی و استفاده از محیط Shell
+### 105.1 Customize and Use the Shell Environment
 
-- Bash و shellهای رایج
-- متغیرهای محیطی و local
-- `PATH`، `HOME`، `SHELL` و `PS1`
-- فایل‌های `.bashrc`، `.profile` و `.bash_profile`
-- alias و function
-- history و history expansion
-- quoting و escaping
-- command substitution
-- wildcard و pathname expansion
-- محیط login و non-login
+- Bash and common shells
+- Environment and local variables
+- `PATH`, `HOME`, `SHELL`, `PS1`
+- `.bashrc`, `.profile`, `.bash_profile`
+- Aliases and functions
+- History and history expansion
+- Quoting and escaping
+- Command substitution
+- Wildcards and pathname expansion
+- Login and non-login shells
 
-### 105.2 شخصی‌سازی یا نوشتن اسکریپت‌های ساده
+### 105.2 Customize or Write Simple Scripts
 
-- ساختار اسکریپت Bash
-- shebang و permission اجرا
-- positional parameterها
-- `$0`، `$1`، `$#`، `$?` و `$@`
-- `if` و `test`
-- `for`، `while` و `until`
+- Bash script structure
+- Shebang and executable permissions
+- Positional parameters
+- `$0`, `$1`, `$#`, `$?`, `$@`
+- `if` and `test`
+- `for`, `while`, `until`
 - `case`
 - `read`
-- توابع Shell
-- exit status
-- ترکیب `find`، `xargs` و loopها
-- استفاده از `set` و `shift` در حد مقدماتی
+- Shell functions
+- Exit status
+- `find`, `xargs` and loops
+- `set` and `shift`
 
-## موضوع 106: رابط‌ها و Desktop
+## 106 Interfaces and Desktops
 
-### 106.1 نصب و پیکربندی X11
+### 106.1 Install and Configure X11
 
-- معماری X Window System
-- X server و X client
-- فایل‌های تنظیمات پایه X11
-- display و `DISPLAY`
-- دسترسی به X از راه دور در حد مفهومی
-- شناخت Wayland و تفاوت کلی آن با X11
+- X Window System architecture
+- X server and X client
+- X11 configuration
+- `DISPLAY`
+- Remote X access
+- Wayland awareness
 
-### 106.2 تنظیم Desktop گرافیکی
+### 106.2 Set Up a Display Manager
 
-- محیط‌های GNOME و KDE Plasma
-- session و display manager
-- تنظیمات زبان، keyboard و mouse
-- مدیریت پنجره‌ها و workspaceها
-- دسترسی‌پذیری
-- مدیریت فونت‌ها
-- remote desktop در حد شناخت
+- GNOME and KDE Plasma
+- Sessions and display managers
+- Language, keyboard and mouse settings
+- Window managers and workspaces
+- Accessibility
+- Fonts
+- Remote desktop awareness
 
-### 106.3 دسترسی و استفاده از داده‌های محلی
+### 106.3 Accessibility
 
-- دسترسی برنامه‌ها به فایل‌ها و deviceها
-- مفهوم desktop session
-- ابزارهای پایه گرافیکی در محیط Linux
-- مدیریت ساده چاپگر با CUPS
+- Desktop accessibility features
+- Assistive technologies
+- Local and remote desktop access
 
-## موضوع 107: وظایف مدیریتی
+## 107 Administrative Tasks
 
-### 107.1 مدیریت حساب‌های کاربری و گروهی
+### 107.1 Manage User and Group Accounts
 
-- `useradd`، `usermod` و `userdel`
-- `groupadd`، `groupmod` و `groupdel`
-- `passwd` و `chage`
-- فایل‌های `/etc/passwd`، `/etc/shadow` و `/etc/group`
-- UID، GID و گروه اصلی
-- گروه‌های ثانویه
+- `useradd`, `usermod`, `userdel`
+- `groupadd`, `groupmod`, `groupdel`
+- `passwd`, `chage`
+- `/etc/passwd`, `/etc/shadow`, `/etc/group`
+- UID, GID and primary groups
+- Supplementary groups
 - `/etc/skel`
-- انقضای حساب و رمز عبور
+- Account and password expiration
 
-### 107.2 زمان‌بندی کارهای مدیریتی
+### 107.2 Automate System Administration Tasks by Scheduling Jobs
 
-- `cron` و `crontab`
-- فرمت cron fieldها
+- `cron` and `crontab`
+- Cron fields
 - `/etc/cron.*`
-- `at` و `atq`
-- `atrm`
-- systemd timer در حد شناخت
-- محدودیت دسترسی با `cron.allow` و `cron.deny`
+- `at`, `atq`, `atrm`
+- systemd timers
+- `cron.allow` and `cron.deny`
 
-### 107.3 محلی‌سازی و timezone
+### 107.3 Localisation and Internationalisation
 
-- locale و متغیرهای `LANG` و `LC_*`
-- `locale` و `localectl`
-- timezone
+- Locales
+- `LANG` and `LC_*`
+- `locale` and `localectl`
+- Time zones
 - `timedatectl`
-- قالب تاریخ، زبان و encoding
+- Date formats, languages and encoding
 
-### 107.4 مدیریت چاپگر و print jobها
+### 107.4 Manage Printers and Print Jobs
 
 - CUPS
-- مفهوم print queue
-- مشاهده و کنترل jobها
-- `lp`، `lpstat` و `cancel`
-- فایل‌ها و سرویس‌های اصلی چاپ
+- Print queues
+- `lp`, `lpstat`, `cancel`
+- Printer services and configuration
 
-### 107.5 مدیریت دسترسی با sudo
+### 107.5 Manage Access Rights
 
-- مفهوم privilege escalation
-- تنظیم `/etc/sudoers`
+- Privilege escalation
+- `/etc/sudoers`
 - `visudo`
-- تعریف کاربر و گروه در sudoers
+- User and group rules
 - `sudo -l`
-- تفاوت sudo و su
-- ثبت رخدادهای sudo
+- `sudo` and `su`
+- Sudo logging
 
-## موضوع 108: سرویس‌های ضروری سیستم
+## 108 Essential System Services
 
-### 108.1 نگهداری زمان سیستم
+### 108.1 Maintain System Time
 
-- ساعت سخت‌افزاری و ساعت سیستم
-- `date` و `hwclock`
+- Hardware and system clocks
+- `date`, `hwclock`
 - `timedatectl`
 - NTP
-- chrony و `chronyc`
-- تنظیم timezone
+- chrony and `chronyc`
+- Time zones
 
-### 108.2 system logging
+### 108.2 System Logging
 
-- syslog و rsyslog
-- facility و severity
-- فایل‌های `/var/log`
+- syslog and rsyslog
+- Facilities and priorities
+- `/var/log`
 - `logger`
-- پیکربندی rsyslog
-- چرخش log با logrotate
+- rsyslog configuration
+- log rotation
 
-### 108.3 Mail Transfer Agent پایه
+### 108.3 Mail Transfer Agent Basics
 
-- نقش MTA
-- تفاوت MTA، MDA و MUA
-- آشنایی با Postfix و Exim
-- mail queue و local delivery
-- فایل‌های log مرتبط با mail
+- MTA, MDA and MUA
+- Postfix and Exim awareness
+- Mail queues
+- Local delivery
+- Mail logs
 
-### 108.4 مدیریت چاپگرها و print jobها
+### 108.4 Manage Printers and Print Jobs
 
 - CUPS daemon
-- افزودن و مشاهده printer
-- queue و job
-- troubleshooting ساده چاپ
+- Printers and queues
+- Print jobs
+- Basic troubleshooting
 
-## موضوع 109: مبانی شبکه
+## 109 Networking Fundamentals
 
-### 109.1 مبانی پروتکل‌های اینترنت
+### 109.1 Fundamentals of Internet Protocols
 
-- مدل TCP/IP
+- TCP/IP model
 - Ethernet
-- IPv4 و IPv6
-- TCP و UDP
-- port و socket
-- DNS، DHCP و HTTP در حد مفاهیم
-- private و public address
+- IPv4 and IPv6
+- TCP and UDP
+- Ports and sockets
+- DNS, DHCP and HTTP concepts
+- Private and public addresses
 
-### 109.2 پیکربندی شبکه پایه
+### 109.2 Basic Network Configuration
 
-- interface و link
-- `ip addr` و `ip link`
-- gateway و route
+- Interfaces and links
+- `ip addr`, `ip link`
+- Gateways and routes
 - `ip route`
-- hostname
+- Hostnames
 - `/etc/hosts`
 - `/etc/resolv.conf`
-- NetworkManager
-- `nmcli`
-- تنظیم موقت و دائمی شبکه
+- NetworkManager and `nmcli`
+- Temporary and persistent configuration
 
-### 109.3 عیب‌یابی پایه شبکه
+### 109.3 Basic Network Troubleshooting
 
 - `ping`
-- `traceroute` و `tracepath`
+- `traceroute`, `tracepath`
 - `ss`
-- `netstat` در حد شناخت
-- `host`، `dig` و `nslookup`
-- بررسی route و DNS
-- تشخیص مشکل link، address، route و name resolution
+- `netstat` awareness
+- `host`, `dig`, `nslookup`
+- Route and DNS troubleshooting
+- Link, address and name resolution problems
 
-### 109.4 پیکربندی DNS client
+### 109.4 Configure Client-Side DNS
 
-- resolver
-- ترتیب lookup
-- nameserver
-- search domain
+- Resolver configuration
+- Lookup order
+- Nameservers
+- Search domains
 - `/etc/nsswitch.conf`
-- بررسی پاسخ DNS با `dig` و `host`
+- `dig` and `host`
 
-### 109.5 پیکربندی و استفاده از SSH
+### 109.5 Configure and Use SSH
 
 - `ssh`
 - `ssh-keygen`
-- `ssh-agent` و `ssh-add`
-- فایل `~/.ssh/config`
-- `scp` و `sftp`
-- احراز هویت با کلید عمومی
-- known_hosts و host key
-- tunnel و port forwarding در حد مفهومی
+- `ssh-agent`, `ssh-add`
+- `~/.ssh/config`
+- `scp`, `sftp`
+- Public key authentication
+- `known_hosts` and host keys
+- Tunneling and port forwarding awareness
 
-### 109.6 انتقال فایل با rsync
+### 109.6 Transfer Files Using rsync
 
-- همگام‌سازی فایل‌ها
-- گزینه‌های پرکاربرد `rsync`
-- انتقال محلی و روی SSH
-- تفاوت archive و mirror
-- حذف فایل‌های مقصد با احتیاط
+- File synchronization
+- Common `rsync` options
+- Local and SSH transfers
+- Archive and mirror behavior
+- Destination deletion precautions
 
-## موضوع 110: امنیت
+## 110 Security
 
-### 110.1 وظایف امنیتی مدیریتی
+### 110.1 Perform Security Administration Tasks
 
-- اصل حداقل دسترسی
-- مدیریت حساب‌های کاربری
-- permission و ownership
-- SUID، SGID و sticky bit
-- جست‌وجوی فایل‌های حساس با `find`
-- مدیریت password aging
-- بررسی loginها با `who`، `w`، `last` و `lastb`
-- بررسی پردازش‌ها و سرویس‌های فعال
+- Principle of least privilege
+- User account security
+- Permissions and ownership
+- SUID, SGID and sticky bit
+- Finding sensitive files
+- Password aging
+- `who`, `w`, `last`, `lastb`
+- Active processes and services
 
-### 110.2 امن‌سازی SSH
+### 110.2 Set Up Host Security
 
-- کلید عمومی و خصوصی
-- permissionهای `.ssh`
-- مدیریت known_hosts
-- غیرفعال‌کردن login مستقیم root در حد پیکربندی
-- انتخاب روش احراز هویت
-- محدودکردن کاربران و گروه‌ها
-- بررسی logهای SSH
+- Public and private keys
+- `.ssh` permissions
+- `known_hosts`
+- Root login restrictions
+- Authentication methods
+- User and group restrictions
+- SSH logs
 
-### 110.3 رمزنگاری و حریم خصوصی
+### 110.3 Securing Data with Encryption
 
-- رمزنگاری متقارن و نامتقارن
-- hash و digest
-- کلید عمومی و خصوصی
+- Symmetric and asymmetric encryption
+- Hashes and digests
+- Public and private keys
 - GPG
-- ساخت، واردکردن و export کلیدها
-- امضا و رمزگذاری فایل
-- OpenSSL در حد مقدماتی
-- مفهوم certificate و CA
+- Key generation, import and export
+- Signing and encrypting files
+- OpenSSL basics
+- Certificates and certificate authorities
 
-### 110.4 کنترل دسترسی با PAM
+### 110.4 Configure User and Host-Level Security
 
-- مفهوم PAM
-- فایل‌های `/etc/pam.d/`
-- authentication، account، session و password
-- آشنایی با ماژول‌های PAM
-- خطر تغییر نادرست تنظیمات PAM
+- PAM concepts
+- `/etc/pam.d/`
+- Authentication, account, session and password modules
+- PAM module awareness
 
-### 110.5 فایروال و امنیت شبکه
+### 110.5 Manage Security Using Firewalls
 
-- مفهوم packet filtering
-- iptables در حد اهداف آزمون
-- nftables در حد آشنایی و کاربرد پایه
-- firewalld و zoneها
-- ufw در توزیع‌های Debian-based
-- پورت‌های باز و سرویس‌های در حال listen
-- سیاست default deny در حد مفهوم
-- تفاوت firewall محلی و cloud security group
+- Packet filtering
+- iptables
+- nftables
+- firewalld and zones
+- ufw
+- Open ports and listening services
+- Default-deny policy
+- Host firewalls and cloud security groups
